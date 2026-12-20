@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Event on ftdr</title>
+		<link>http://localhost:1313/tags/event/</link>
+		<description>Recent content in Event on ftdr</description>
+		<generator>Hugo</generator>
+		<language>ja</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 03 Aug 2026 11:07:40 +0900</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/event/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>ZINE FES NIIGATA</title>
+				<link>http://localhost:1313/posts/zinefes0823/</link>
+				<pubDate>Mon, 03 Aug 2026 11:07:40 +0900</pubDate>
+				<guid>http://localhost:1313/posts/zinefes0823/</guid>
+				<description>&lt;p&gt;I’ll be at ZINEフェス新潟 with my new two zines.&lt;/p&gt;&#xA;&lt;p&gt;You are not in these photographs. Or perhaps you are. Either way I hope you&amp;rsquo;ll recognize something of yourself in them.&lt;/p&gt;&#xA;&lt;p&gt;Hope to see you there :-)&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
