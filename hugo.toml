@@ -1,4 +1,4 @@
 baseURL = 'https://sceneighbor.netlify.app/'
-languageCode = 'ja'
+locale = 'ja'
 title = 'ftdr'
 theme = "shibui"
