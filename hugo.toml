@@ -4,4 +4,4 @@ title = 'ftdr'
 theme = "shibui"
 
 [params]
-  ogImage = "/images/default.png"
+ogImage = "/images/default.png"
