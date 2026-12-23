@@ -1,0 +1,11 @@
+{{- $src := .Destination -}}
+{{- $path := strings.TrimPrefix "/images/" .Destination -}}
+
+{{- if ne $path .Destination -}}
+  {{- with resources.Get (printf "images/%s" $path) -}}
+    {{- $img := .Resize "1800x webp q82" -}}
+    {{- $src = $img.RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+
+<img src="{{ $src | safeURL }}" alt="{{ .PlainText }}" loading="lazy" decoding="async">

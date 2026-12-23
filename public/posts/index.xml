@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Posts on ftdr</title>
-		<link>https://sceneighbor.netlify.app/posts/</link>
+		<link>http://localhost:1313/posts/</link>
 		<description>Recent content in Posts on ftdr</description>
 		<generator>Hugo</generator>
 		<language>ja</language>
@@ -12,47 +12,47 @@
 		
 			<lastBuildDate>Sun, 20 Dec 2026 20:20:56 +0900</lastBuildDate>
 		
-			<atom:link href="https://sceneighbor.netlify.app/posts/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>moments_Takasaki 2</title>
-				<link>https://sceneighbor.netlify.app/posts/2612182/</link>
+				<link>http://localhost:1313/posts/2612182/</link>
 				<pubDate>Sun, 20 Dec 2026 20:20:56 +0900</pubDate>
-				<guid>https://sceneighbor.netlify.app/posts/2612182/</guid>
-				<description>&lt;p&gt;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_y02.jpeg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_y01.jpeg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_y03.jpeg&#34; alt=&#34;群馬&#34;&gt;&lt;/p&gt;</description>
+				<guid>http://localhost:1313/posts/2612182/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/g_y02_hu_8833d7265056e1ae.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/g_y01_hu_328da4332224da5f.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/g_y03_hu_1badf55797673b1f.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>moments_Takasaki</title>
-				<link>https://sceneighbor.netlify.app/posts/251218photo/</link>
+				<link>http://localhost:1313/posts/251218photo/</link>
 				<pubDate>Sun, 20 Dec 2026 10:40:47 +0900</pubDate>
-				<guid>https://sceneighbor.netlify.app/posts/251218photo/</guid>
-				<description>&lt;p&gt;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_01.jpeg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_02.jpeg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/dg_05.jpeg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_03.jpeg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_06.jpeg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_07.jpeg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_08.jpg&#34; alt=&#34;群馬&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/g_04.jpeg&#34; alt=&#34;群馬&#34;&gt;&lt;/p&gt;</description>
+				<guid>http://localhost:1313/posts/251218photo/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/g_01_hu_22dbc0cfeea8d5a7.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/g_02_hu_46cc6b6cd9f3e8d6.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/dg_05_hu_3836b94790aa2bae.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/g_03_hu_eceea25494168076.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/g_06_hu_7642d0c60ab10b79.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/g_07_hu_a0a34d6c84c15324.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/g_08_hu_44e5d05425a1cd79.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/g_04_hu_50e754835d28e3d2.webp&#34; alt=&#34;群馬&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>monochrome_sendai 2</title>
-				<link>https://sceneighbor.netlify.app/posts/m-sendai2/</link>
+				<link>http://localhost:1313/posts/m-sendai2/</link>
 				<pubDate>Sat, 14 Feb 2026 10:32:50 +0900</pubDate>
-				<guid>https://sceneighbor.netlify.app/posts/m-sendai2/</guid>
-				<description>&lt;p&gt;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_09.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_10.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_11.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_12.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_13.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_14.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_15.jpg&#34; alt=&#34;仙台&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;ILFORD DELTA400&lt;/p&gt;</description>
+				<guid>http://localhost:1313/posts/m-sendai2/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/s_09_hu_b12b6312824d7269.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_10_hu_e7c73cb71f9f53ed.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_11_hu_11f80bde9953c2e6.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_12_hu_9b6da0a7093060fd.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_13_hu_f0e1eea1241f5b83.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_14_hu_e304c95484496a25.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_15_hu_69d2f690e1cc65aa.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;ILFORD DELTA400&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>monochrome_sendai</title>
-				<link>https://sceneighbor.netlify.app/posts/m_sendai/</link>
+				<link>http://localhost:1313/posts/m_sendai/</link>
 				<pubDate>Sat, 18 Oct 2025 13:07:06 +0900</pubDate>
-				<guid>https://sceneighbor.netlify.app/posts/m_sendai/</guid>
-				<description>&lt;p&gt;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_01.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_02.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_03.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_04.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_05.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_06.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_07.jpg&#34; alt=&#34;仙台&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/s_08.jpg&#34; alt=&#34;仙台&#34;&gt;&lt;/p&gt;</description>
+				<guid>http://localhost:1313/posts/m_sendai/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/s_01_hu_306d3dc2fe00747c.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_02_hu_85d1e9f06f1d6947.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_03_hu_dfb19cfcfbe05eee.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_04_hu_da0cfa43bcc76ecb.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_05_hu_591431e1205edcc7.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_06_hu_be4e5d006db6e969.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_07_hu_a6b542b4f9457cee.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/s_08_hu_90164c337197a595.webp&#34; alt=&#34;仙台&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>monochrome_yokohama</title>
-				<link>https://sceneighbor.netlify.app/posts/m_yokohama/</link>
+				<link>http://localhost:1313/posts/m_yokohama/</link>
 				<pubDate>Thu, 16 Oct 2025 10:55:56 +0900</pubDate>
-				<guid>https://sceneighbor.netlify.app/posts/m_yokohama/</guid>
-				<description>&lt;p&gt;&lt;img src=&#34;https://sceneighbor.netlify.app/images/y_01.jpg&#34; alt=&#34;横浜&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/y_02.jpg&#34; alt=&#34;横浜&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/y_03.jpg&#34; alt=&#34;横浜&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/y_04.jpg&#34; alt=&#34;横浜&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/y_05.jpg&#34; alt=&#34;横浜&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/y_06.jpg&#34; alt=&#34;横浜&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/y_07.jpg&#34; alt=&#34;横浜&#34;&gt;&#xA;&lt;img src=&#34;https://sceneighbor.netlify.app/images/y_08.jpg&#34; alt=&#34;横浜&#34;&gt;&lt;/p&gt;</description>
+				<guid>http://localhost:1313/posts/m_yokohama/</guid>
+				<description>&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/y_01_hu_bd7d027c63e1cd05.webp&#34; alt=&#34;横浜&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/y_02_hu_fe84111a928748cb.webp&#34; alt=&#34;横浜&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/y_03_hu_a83d616b64f061b8.webp&#34; alt=&#34;横浜&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/y_04_hu_730d42c6106dd295.webp&#34; alt=&#34;横浜&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/y_05_hu_ece33da9582a00b8.webp&#34; alt=&#34;横浜&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/y_06_hu_74c6915200449be4.webp&#34; alt=&#34;横浜&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/y_07_hu_cc31eab258ceac25.webp&#34; alt=&#34;横浜&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&#xA;&lt;img src=&#34;http://localhost:1313/images/y_08_hu_cc94c5ac44c828a9.webp&#34; alt=&#34;横浜&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>ブログを作るだけの趣味</title>
-				<link>https://sceneighbor.netlify.app/posts/test/</link>
+				<link>http://localhost:1313/posts/test/</link>
 				<pubDate>Tue, 16 Sep 2025 16:55:17 +0900</pubDate>
-				<guid>https://sceneighbor.netlify.app/posts/test/</guid>
+				<guid>http://localhost:1313/posts/test/</guid>
 				<description>&lt;p&gt;たまには蕎麦でも打つかみたいなおそらくそういう気分でたまには新しいブログ作ってみるかという衝動が起こる。べつにすごいやりたいわけではないんだけどただただこの作業がしたいだけで作ることがある。運用のことは考えてない。ただなんとなくしずインみたいにブラウザ上で記事作成できるサービスを探してたのはあり、その結果が色々なんかうまく使えなくて疲労ではあった。&lt;/p&gt;&#xA;&lt;p&gt;ブラウザ上で爆速で何かを走り書くことをしずイン以外でまた試したい気持ちはありつつ、まあまあべつに慌てる用事もないので。&lt;/p&gt;</description>
 			</item>
 	</channel>
